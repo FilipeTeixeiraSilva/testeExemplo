@@ -1,0 +1,12 @@
+# Dependências (nunca subir, são pesadas)
+node_modules/
+
+# Relatórios e arquivos de dados (gerados localmente)
+cucumber_report.json
+cucumber_report.html
+
+# Pastas de log e temporários do Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
